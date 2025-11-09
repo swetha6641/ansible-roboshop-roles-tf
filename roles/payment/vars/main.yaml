@@ -1,0 +1,5 @@
+CART_HOST: cart.swetha.fun
+USER_HOST: user.swetha.fun
+RABBITMQ_HOST: rabbitmq.swetha.fun
+RABBITMQ_USER: roboshop
+RABBITMQ_PASSWORD: roboshop123
